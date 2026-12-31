@@ -1,4 +1,4 @@
-# Vatic prediction markets
+# Vatic
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vatic prediction markets is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vaticmarkets.io/
+Vatic (vaticmarkets.io) is a free-to-play prediction market game: creators ask Yes/No or multiple-choice questions about football, fights, politics, finance and crypto, and players make calls with Vpoints, a play currency with no cash value, earning VXP, Ranked tiers and leaderboard places. For developers and AI agents, Vatic publishes a prediction data API with live crowd probabilities, timestamped market history, verified outcomes with sources and crowd accuracy (free summaries, live data paid per call in USDC via x402), described by an OpenAPI document, plus a Streamable HTTP MCP server.
+
+**Areas:** Company · Prediction Markets · Forecasting · Crowd Data · Sports · Crypto · Games · x402 · MCP
+
+## Vatic on APIs.io
+
+Everything profiled for Vatic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vaticmarkets-io/](https://apis.io/providers/vaticmarkets-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Vatic Free API](https://apis.io/apis/vaticmarkets-io/vaticmarkets-io-free-api/) — The free API from Vatic, for free.
+- [Vatic Paid API](https://apis.io/apis/vaticmarkets-io/vaticmarkets-io-paid-api/) — The paid API from Vatic, for paid.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vatic Agentic Access](https://apis.io/agentic-access/vaticmarkets-io/vaticmarkets-io-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Vatic Openapi Overlay](https://apis.io/overlays/vaticmarkets-io/vaticmarkets-io-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vatic API Rules](https://apis.io/rules/vaticmarkets-io/vaticmarkets-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vatic Authentication](https://apis.io/security/vaticmarkets-io/vaticmarkets-io-authentication/)
+- [Vatic Domain Security](https://apis.io/security/vaticmarkets-io/vaticmarkets-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vatic Plans Pricing](https://apis.io/plans/vaticmarkets-io/vaticmarkets-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Vatic Rate Limits](https://apis.io/rate-limits/vaticmarkets-io/vaticmarkets-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vaticmarkets.io/)
+- [Documentation](https://vaticmarkets.io/developers)
+- [Getting started](https://vaticmarkets.io/blog/category/guides)
+- [Sign up](https://vaticmarkets.io/login)
+- [Blog](https://vaticmarkets.io/blog)
+- [Terms of service](https://vaticmarkets.io/terms)
+- [Privacy policy](https://vaticmarkets.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 52.1** — developing · rubric 0.42.1 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 50.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 55.1 |
+| Access clarity | 50.6 |
+
+**Agent readiness 30.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vaticmarkets-io/](https://apis.io/providers/vaticmarkets-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vatic: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vaticmarkets-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
